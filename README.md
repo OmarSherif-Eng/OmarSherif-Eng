@@ -9,7 +9,6 @@
 
 ### 🔭 Currently Learning & Doing
 * 💻 Actively training for the **ICPC** (Problem Solving & Algorithms).
-* 🛡️ Studying basics of **Cybersecurity** (Cisco Networking Academy).
 * ⚙️ Building core backend systems with **Object-Oriented Programming**.
 * 📈 Developing adaptable mindsets via the **McKinsey Forward Program**.
 
